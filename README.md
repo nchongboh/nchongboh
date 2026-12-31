@@ -97,6 +97,37 @@ A second documented business analysis case study / **proposed solution** — an 
 
 📂 Full case study, scope and governance index: **[nchongboh/contract-insight](https://github.com/nchongboh/contract-insight)**
 
+---
+
+## 🚀 Featured portfolio project 3
+
+### [AWS Lakehouse Modernisation: Reliable, Cost-Efficient Analytics Platform](https://github.com/nchongboh/aws-lakehouse-modernisation)
+
+A third documented **business analysis case study / proposed target-state solution** — modernising an analytics data platform from SQL Server on Amazon RDS extracted via AWS Glue to S3 CSV, to an AWS Lakehouse architecture using **Parquet** and **Apache Iceberg**.
+
+**The business problem (as documented)**
+- **CSV-based extraction** creates duplication, overwrite risk, and schema fragility
+- **Full-table overwrites** destroy historical data with no built-in recovery
+- **Performance and cost issues** — large CSV files increase Athena query costs and scan times
+
+**Proposed target state (not implemented)**
+- **Apache Parquet** columnar storage with schema enforcement
+- **Apache Iceberg** on S3 providing ACID atomic loads, incremental changes, time travel, and rollback
+- **Retention and vacuum** policies for storage cost management
+- **AWS Glue Data Catalog** for centralised metadata management
+- **Amazon Athena** for interactive SQL analytics
+- **BI tool interoperability** — Power BI, Looker Studio, and Tableau via Athena or native connectors
+
+**Delivery phases (proposed)**
+- Discovery / Gap Analysis → Design → Pilot (1–3 high-value tables) → Operationalise → Scale Out
+
+**Stakeholders**
+- Data Engineer · Platform Owner · Analytics User / Analyst · Data Consumer · Data Owner · Business User
+
+> ⚠️ **Please note:** this repository presents a **documented business analysis case study / proposed target-state solution**. It does not imply the platform has been implemented or that benefits have been measured. All outcomes and metrics are **expected outcomes and targets only**, not achieved results.
+
+📂 Full case study, requirements, and delivery plan index: **[nchongboh/aws-lakehouse-modernisation](https://github.com/nchongboh/aws-lakehouse-modernisation)**
+
 ## 📫 Let's connect
 
 - GitHub: [@nchongboh](https://github.com/nchongboh)

@@ -1,133 +1,49 @@
-# Hi there 👋 I'm Gilbert
+# Gilbert — Business Analyst
 
-**PhD-qualified Business Analyst & Research Scientist**
+**Business Analyst | Data Business Analyst | Requirements, Process Improvement and Data Projects**
 
-I bridge business, data, and research. As a PhD-trained research scientist working as a business analyst, I combine analytical rigour with structured problem-solving and clear communication. My experience spans **business analysis, data analytics, research, and life sciences**. I previously worked as a **Business Analyst at Primedsoft** — profile background that informs how I approach modern business challenges.
+I am a PhD-qualified Business Analyst who connects business needs to clear requirements, mapped processes and prioritised solutions. My work spans business analysis, data analytics and technology projects, supported by research and life-sciences experience. I focus on documentation and traceability that teams can act on, and on stating clearly what is proposed versus what has been delivered.
 
-## 🧭 Areas of expertise
+## Core skills
 
-- **Business analysis** — stakeholder analysis, as-is / to-be process mapping, scope definition, requirements elicitation and documentation, gap analysis
-- **Delivery methods** — Agile / Scrum, MVP scoping, MoSCoW prioritisation, epics and WBS breakdown, KPI definition and progress reporting
-- **Data analytics** — data analysis, evidence-based interpretation and reporting
-- **Research & life sciences** — PhD-qualified research scientist background
+- **Requirements and analysis:** requirements elicitation, stakeholder analysis, user stories, acceptance criteria, gap analysis, MoSCoW prioritisation, traceability
+- **Process and delivery:** process mapping, AS-IS / TO-BE analysis, Agile / Scrum delivery, backlog management, MVP scoping, epics and WBS, RAID log, UAT support
+- **Data and analytics:** SQL and data analytics, data quality, data governance, cloud data platforms (AWS), KPI definition and reporting
+- **Domain and product:** AI-enabled products, research and life-sciences context, decision support, documentation
 
-## 🚀 Featured portfolio project 1
+## Featured projects
 
-### [Quantum Solution — Training Booking and Payment System](https://github.com/nchongboh/quantum-solution-business-analysis)
+Each repository is a documented Business Analyst case study or proposed solution. None claim system implementation or measured business outcomes.
 
-A documented business analysis case study / proposed solution for **Dewal Co.**, a training provider.
+### 1. [Quantum Solution — Training Booking and Payment System](https://github.com/nchongboh/quantum-solution-business-analysis)
 
-**The business problem (as documented)**
-- Training bookings handled over **telephone and email**
-- **Manual approvals** causing delays and coordination overhead
-- Administration managed through **Excel spreadsheets**
+- **Problem:** training bookings handled by telephone and email, manual approvals and spreadsheet-based administration for a training provider.
+- **BA contribution:** stakeholder analysis, AS-IS / TO-BE process mapping, scope definition, requirements documentation, gap analysis, MoSCoW prioritisation, MVP scoping, epics and WBS, wireframes, KPI definition.
+- **Skills demonstrated:** requirements elicitation, process mapping, stakeholder management, prioritisation, Agile delivery, documentation.
+- **Status:** documented case study / proposed solution.
 
-**Objectives**
-- Deliver a **cost-effective** solution
-- **Automate the booking process**
-- **Revamp the company website**
-- Enable **online payments**
+### 2. [Contract Insight — AI-Powered Contract Understanding and Review](https://github.com/nchongboh/contract-insight)
 
-**Evidenced BA activities**
-- Stakeholder analysis
-- As-is / to-be process mapping
-- Scope definition
-- Requirements elicitation and documentation
-- Gap analysis
-- Agile / Scrum delivery approach with an MVP strategy
-- MoSCoW prioritisation
-- Epics and Work Breakdown Structure (WBS)
-- Wireframes
-- KPIs and progress reporting
+- **Problem:** lengthy, complex contracts reviewed slowly, risk clauses missed, and review status fragmented across email, shared drives and spreadsheets.
+- **BA contribution:** problem definition, project objectives, in-scope and out-of-scope boundaries (including an explicit no-legal-advice boundary), success-metric targets, stakeholder register, RACI and RAID governance, AI risk stage gates.
+- **Skills demonstrated:** requirements analysis, scope management, stakeholder management, governance, traceability, acceptance criteria and UAT planning.
+- **Status:** documented case study / proposed solution. All figures are targets or planning figures, not achieved results.
 
-> ⚠️ **Please note:** this repository presents a **documented case study / proposed solution**. It does not claim system implementation or measured business outcomes.
+### 3. [AWS Lakehouse Modernisation — Reliable, Cost-Efficient Analytics Platform](https://github.com/nchongboh/aws-lakehouse-modernisation)
 
-📂 Full documentation, process models, project management artefacts, and design artefacts: **[nchongboh/quantum-solution-business-analysis](https://github.com/nchongboh/quantum-solution-business-analysis)**
+- **Problem:** CSV-based extraction from SQL Server on Amazon RDS causing duplication, overwrite risk, schema fragility and rising Athena query cost.
+- **BA contribution:** AS-IS / TO-BE gap analysis, epics and requirements, user stories with acceptance criteria, stakeholder roles and responsibilities, risks and dependencies, phased delivery plan.
+- **Skills demonstrated:** data requirements analysis, data quality, data governance, acceptance criteria, UAT planning, stakeholder management, cloud data platforms.
+- **Status:** proposed target-state solution. Outcomes and metrics are expected targets, not measured results.
 
----
+## What I bring
 
-## 🚀 Featured portfolio project 2
+My background combines research and life-sciences domain experience with business analysis and data work, including a previous Business Analyst role at Primedsoft. That mix supports work in healthcare, life sciences, data and technology transformation, where accuracy, governance and clear documentation matter. I work best where business, technical and operational stakeholders need a shared, traceable view of the problem and the plan.
 
-### [Contract Insight — AI-Powered Contract Understanding & Review](https://github.com/nchongboh/contract-insight)
+## About these repositories
 
-A second documented business analysis case study / **proposed solution** — an AI-powered contract understanding and review solution.
+The three featured projects are case studies and proposed solutions written to show business analysis approach and documentation. Folder indexes mark planned artefacts as planned, and no implementation, adoption or performance results are claimed.
 
-**The business problem (as documented)**
-- Contracts are **lengthy and complex**, making end-to-end review slow and effort-intensive
-- **Critical clauses and obligations are easily overlooked**, creating legal and financial exposure
-- Review status, versions and approvals are **fragmented** across email, shared drives and spreadsheets
-
-**Project objectives (proposed — not achieved results)**
-- **Proposed 60–80% reduction in contract review time** *(project objective, not a measured outcome)*
-- **Improved understanding** of lengthy, complex contracts via plain-language summaries and clause classification
-- **Reduced legal and financial exposure** through early risk scoring and alerts
-- **Scalable review** with an integrated **payment portal**
-
-**Scope (proposed)**
-- MVP bounded to a defined contract catalogue and a single review workflow
-- Contract **upload, OCR extraction and integrations** with source systems
-- **AI summarisation and clause classification**
-- **Risk scoring and alerts** with escalation routing
-- **Collaboration** workspaces, comments and an auditable approval trail
-- **Web and mobile** experience
-- **Payment portal** for counterparty onboarding and payments
-
-**Explicitly out of scope**
-- **Legal advice or binding legal interpretation** — decision support only; final judgement stays with qualified counsel
-- **Automated negotiation** of contract terms or counter-proposals
-
-**Success metrics — all TARGETS, not achieved results**
-- ≥ 70% adoption in 3 months *(target)*
-- ≥ 30% reduction in review time *(target)*
-- AI accuracy at the approved threshold *(target / acceptance gate)*
-- Zero critical compliance breaches *(target)*
-
-**Indicative timeline (proposed)**
-- Discovery & feasibility — **1 week**
-- MVP build — **2 weeks**
-- Testing & launch — **1 week**
-
-**Stakeholders**
-- CDO (executive sponsor) · Product Owner · Business Analyst · Engineering · Data & AI · Legal & Compliance · IT Operations
-
-**Governance**
-- Agile delivery with **AI risk stage gates**, **RACI**, **RAID log** and a defined **communication cadence**
-
-> ⚠️ **Please note:** this repository presents a **documented case study / proposed solution**. It does not claim system implementation or measured business outcomes. All figures above are **targets or planning figures only**.
-
-📂 Full case study, scope and governance index: **[nchongboh/contract-insight](https://github.com/nchongboh/contract-insight)**
-
----
-
-## 🚀 Featured portfolio project 3
-
-### [AWS Lakehouse Modernisation: Reliable, Cost-Efficient Analytics Platform](https://github.com/nchongboh/aws-lakehouse-modernisation)
-
-A third documented **business analysis case study / proposed target-state solution** — modernising an analytics data platform from SQL Server on Amazon RDS extracted via AWS Glue to S3 CSV, to an AWS Lakehouse architecture using **Parquet** and **Apache Iceberg**.
-
-**The business problem (as documented)**
-- **CSV-based extraction** creates duplication, overwrite risk, and schema fragility
-- **Full-table overwrites** destroy historical data with no built-in recovery
-- **Performance and cost issues** — large CSV files increase Athena query costs and scan times
-
-**Proposed target state (not implemented)**
-- **Apache Parquet** columnar storage with schema enforcement
-- **Apache Iceberg** on S3 providing ACID atomic loads, incremental changes, time travel, and rollback
-- **Retention and vacuum** policies for storage cost management
-- **AWS Glue Data Catalog** for centralised metadata management
-- **Amazon Athena** for interactive SQL analytics
-- **BI tool interoperability** — Power BI, Looker Studio, and Tableau via Athena or native connectors
-
-**Delivery phases (proposed)**
-- Discovery / Gap Analysis → Design → Pilot (1–3 high-value tables) → Operationalise → Scale Out
-
-**Stakeholders**
-- Data Engineer · Platform Owner · Analytics User / Analyst · Data Consumer · Data Owner · Business User
-
-> ⚠️ **Please note:** this repository presents a **documented business analysis case study / proposed target-state solution**. It does not imply the platform has been implemented or that benefits have been measured. All outcomes and metrics are **expected outcomes and targets only**, not achieved results.
-
-📂 Full case study, requirements, and delivery plan index: **[nchongboh/aws-lakehouse-modernisation](https://github.com/nchongboh/aws-lakehouse-modernisation)**
-
-## 📫 Let's connect
+## Contact
 
 - GitHub: [@nchongboh](https://github.com/nchongboh)
